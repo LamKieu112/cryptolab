@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cryptolab"
+version = "0.1.0"
+description = "Terminal lab for RSA, Diffie-Hellman, ECDH, quantum and post-quantum key exchange"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["textual>=1.0", "cryptography", "sympy", "numpy", "kyber-py"]
+
+[project.optional-dependencies]
+quantum = ["qiskit", "qiskit-aer"]
+
+[project.scripts]
+cryptolab = "cryptolab.tui:main"
+
+[tool.setuptools]
+packages = ["cryptolab"]
