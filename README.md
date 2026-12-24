@@ -5,9 +5,9 @@ A terminal app for hands-on cryptography experiments across five tabs (toy sizes
 
 ## Screenshots
 
-![Crypto Lab - Dark theme](assets/dark.png)
+![Crypto Lab - Dark theme](dark.png)
 
-![Crypto Lab - Light theme](assets/light.png)
+![Crypto Lab - Light theme](light.png)
 
 ## Quick Setup (Windows PowerShell)
 
